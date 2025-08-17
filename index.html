@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Creative Stopwatch — Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="app">
+    <div class="toolbar">
+      <button class="icon-btn" id="themeToggle" title="Toggle theme">🌙</button>
+      <button class="icon-btn" id="soundToggle" title="Toggle sound/vibration">🔈</button>
+    </div>
+
+    <div class="brand">
+      <span class="dot"></span>
+      <h1>Stopwatch Pro</h1>
+      <span class="dot"></span>
+    </div>
+
+    <div class="timer" id="timer">00:00:00.00</div>
+    <div class="subline" id="status">Ready</div>
+
+    <div class="controls">
+      <button id="startStopBtn">Start</button>
+      <button id="lapBtn" disabled>Lap</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <div class="row">
+      <button id="clearLapsBtn" disabled>Clear Laps</button>
+      <button id="markBtn" title="Mark & Pause (quick split)" disabled>Mark & Pause</button>
+    </div>
+
+    <section class="laps">
+      <header>
+        <span>Laps</span>
+        <span id="lapCount">0</span>
+      </header>
+      <ul id="lapList" class="lap-list"></ul>
+      <div class="export-row">
+        <button id="exportTxtBtn" disabled>Export TXT</button>
+        <button id="exportCsvBtn" disabled>Export CSV</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
